@@ -1,0 +1,26 @@
+﻿#pragma once
+#include<stdbool.h>
+#include <stdlib.h>
+#include <time.h>
+
+typedef int BDataType;
+typedef struct BinaryTreeNode
+{
+	BDataType x;
+    BTNode* leftchild;
+	BTNode* rightchild;
+}BTNode;
+
+
+//typedef struct BinaryTree
+//{
+//
+//}BiTree;
+
+void PrevOrder(BTNode* root);
+BTNode* BuyNode(BDataType x);
+void MidOrder(BTNode* root);
+void BackOrder(BTNode* root);
+//int TreeSize(BTNode* root,int*size);
+int TreeLeafSize(BTNode* root);
+int TreeHeight(BTNode* root);
